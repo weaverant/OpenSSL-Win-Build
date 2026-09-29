@@ -90,5 +90,10 @@ location is not possible.
     cd ..
     git add openssl
     git commit -m "Bump openssl to X.Y.Z"
+    git push origin main
+    git tag vX.Y.Z
+    git push origin vX.Y.Z
 
-Then rebuild with `.\build.ps1`.
+Pushing the `vX.Y.Z` tag runs the release workflow, which builds, tests and
+publishes the installer and ZIP as a GitHub Release. To build locally
+instead, rebuild with `.\build.ps1`.
