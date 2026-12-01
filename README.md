@@ -64,7 +64,7 @@ Options:
 
 | Switch / Param | Default | Notes |
 |----------------|---------|-------|
-| `-Target`        | `VC-WIN64A` | also `VC-WIN32`, `VC-WIN64-ARM`, ... (see `NOTES-WINDOWS.md` in the submodule) |
+| `-Target`        | `VC-WIN64A-HYBRIDCRT` | static VC runtime, so no VC++ Redistributable needed; also `VC-WIN64A`, `VC-WIN32`, ... (see `NOTES-WINDOWS.md` in the submodule) |
 | `-InstallPrefix` | `C:\Program Files\OpenSSL-Win64` | baked into the binaries at Configure time |
 | `-OpenSSLDir`    | `C:\Program Files\Common Files\SSL` | baked into the binaries at Configure time |
 | `-SkipTests`     | off | |

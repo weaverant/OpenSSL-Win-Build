@@ -2,7 +2,10 @@
 param(
     [string]$InstallPrefix = 'C:\Program Files\OpenSSL-Win64',
     [string]$OpenSSLDir    = 'C:\Program Files\Common Files\SSL',
-    [string]$Target        = 'VC-WIN64A',
+    # HYBRIDCRT: static VC runtime (no vcruntime140.dll, which clean Server 2019 lacks),
+    # dynamic UCRT. Not enable-static-vcruntime: that also makes the UCRT static, so
+    # each module gets its own FILE* and programs without applink abort.
+    [string]$Target        = 'VC-WIN64A-HYBRIDCRT',
     [switch]$SkipTests,
     [switch]$Clean
 )
